@@ -57,3 +57,6 @@ ReportExporter is an abstract class. It stores the shared title and generated da
 Timestampable is a trait used by ReportExporter to provide generatedAt().
 
 saveReport() accepts any Exportable, so the same function saves both the CSV and Markdown files to the output folder without knowing the exact class.
+
+## AI Declaration
+I used AI to help understand OOP concepts and structure the code for Q1-Q4 and this README. I reviewed and tested the code, and I understand and can explain every part submitted.
